@@ -1,0 +1,6 @@
+{
+  "name": "Alfa Médio, ENEM & Técnico",
+  "description": "Plataforma do ecossistema SILA / Letra Alfa para estudantes do Ensino Médio, ENEM e Ensino Técnico com corretor de redação, trabalhos ABNT, seminários e Modo Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
